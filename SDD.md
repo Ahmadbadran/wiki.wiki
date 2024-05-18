@@ -34,6 +34,9 @@ The system architecture of our Online Outlet Store, "Online Outlet Store," is de
 - Responsible for interacting with data sources such as databases, web services, or local storage.
 - Handles data retrieval, storage, and manipulation operations to ensure efficient clothing item management and user transactions.
 
+## Interactions
+![Interactions.png](https://github.com/Ahmadbadran/wiki/blob/main/Sequence-diagram-for-online-shopping-cloud-service.png)
+
 # Design Patterns and Principles
 
 ## Design Patterns
