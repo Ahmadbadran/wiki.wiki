@@ -79,8 +79,6 @@ The system architecture of our Online Outlet Store, "Online Outlet Store," is de
 - successful screen
 ![successful.png](https://github.com/Ahmadbadran/wiki/blob/main/successful.png)
 
-## Navigation:
-- Update navigation wireframes to include filters for categories like types, brands, sizes, and colors.
 
 # Dependencies
 
