@@ -20,6 +20,7 @@ The software design document outlines the architecture and design for the Online
 The system architecture of our Online Outlet Store, "Online Outlet Store," is designed to provide a robust and scalable platform for managing clothing items, facilitating user interactions, and ensuring seamless navigation throughout the application.
 
 ## Components
+![COMPOMENTS.png](https://github.com/ASU-Faisal/SRS_Project/blob/main/COMPOMENTS.png)
 
 ### Presentation Layer (UI)
 - Responsible for presenting the user interface to users, including features like clothing browsing, searching, and purchasing.
