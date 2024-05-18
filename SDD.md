@@ -55,6 +55,11 @@ The system architecture of our Online Outlet Store, "Online Outlet Store," is de
 # User Interface Design
 
 ## Wireframes:
+- splash screen
+![splash.png](https://github.com/Ahmadbadran/wiki/blob/main/Splash%20Screen.png)
+
+- Home screen
+![home.png](https://github.com/Ahmadbadran/wiki/blob/main/Home%20Screen.png)
 
 
 ## Navigation:
