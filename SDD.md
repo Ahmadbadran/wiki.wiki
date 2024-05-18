@@ -49,13 +49,13 @@ The system architecture of our Online Outlet Store, "Online Outlet Store," is de
 
 # Data Design
 ## ER Diagram
-- The ER diagram will need to be updated to reflect entities related to clothing such as items, categories, sizes, colors, brands, and customer reviews.
+- The ER diagram reflects entities related to clothing such as items, categories, sizes, colors, brands, and customer reviews.
 ![Interactions.png](https://github.com/Ahmadbadran/wiki/blob/main/Untitled%20Workspace.png)
 
 # User Interface Design
 
 ## Wireframes:
-- Update wireframes to reflect the clothing store interface, showcasing product grids, detailed product views, and checkout processes.
+
 
 ## Navigation:
 - Update navigation wireframes to include filters for categories like types, brands, sizes, and colors.
