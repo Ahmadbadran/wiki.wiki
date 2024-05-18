@@ -27,15 +27,15 @@ In the realm of fashion, having an engaging online platform that will provide cl
 ![Use Case Diagram Updated URL](https://github.com/ASU-Faisal/SRS_Project/blob/main/jj.png)
 
 Use Case Specification:-                                                          
-| use case: ADD Book                                                                     | 
+| use case: ADD item                                                                     | 
 |---------------------------------------------------------------------------|
 | ID: 1                                                                     | 
 | Brief Description:|   
-| The platform will display the settings for the admin (Faisal) panel to add new books|
+| The platform will display the settings for the admin panel to add new items|
 |                   |
 | Primary Actor:    |  
 |                   |                         
-|  Faisal           |                      
+|  admin           |                      
 |                   |                         
 | Secondary Actors: |
 | None.             |  
@@ -47,30 +47,30 @@ Use Case Specification:-
 |  2.2.             |                                     
 |  1. Admin navigates to the "Platform Details" section.| 
 |  2. System retrieves and displays platform details.   |
-|  3. Admin will add books.                             |                                                                             
+|  3. Admin will add items.                             |                                                                             
 | Postconditions:                                       |                                                             
 |  1. The Admin has displayed the platform details.     |            
-|  2. The Admin has displayed section for adding books. | 
-|  3. The Admin has add Books.                          |                                                                                    
+|  2. The Admin has displayed section for adding items. | 
+|  3. The Admin has add items.                          |                                                                                    
 | Alternative Flows:                                    |                                                      
 | None.                                                 |
 
-| use case: update books                                                    | 
+| use case: update items                                                    | 
 |---------------------------------------------------------------------------|
 | ID: 2                                                                     |   
 | Brief Description:|   
-| The platform provides functional management for admin (Faisal) to update books|
+| The platform provides functional management for admin to update items|
 |                                                                               |
 | Primary Actor:                                                                |  
 |                                                                               |                         
-|  Faisal                                                                       |                      
+|  admin                                                                       |                      
 |                |                         
 | Secondary Actors: |
 | None.             |  
 | Preconditions:    |
 | 1. Admin will have an account| 
 |  2. Admin will have to login to system|
-| 3. Admin can update Books  |
+| 3. Admin can update items  |
 |                            |
 | main flow:        |
 |  1.               |
@@ -79,30 +79,30 @@ Use Case Specification:-
 |  2.2.             |                                     
 |  1. Admin navigates to the "Platform Details" section.| 
 |  2. System retrieves and displays platform details.  |
-|  3. Admin will update books.                             |                                                                             
+|  3. Admin will update items.                             |                                                                             
 | Postconditions:   |                                                             
 |  1. The platform has displayed the platform details. |            
-|  2. The Platform has displayed history updated book.| 
-|  3. The platform has update old Book.              |                                                                                    
+|  2. The Platform has displayed history updated items.| 
+|  3. The platform has update old items.              |                                                                                    
 | Alternative Flows:                                             |                                                      
 | None.                                                          |
 
-| use case: remove book                                                                     | 
+| use case: remove item                                                                     | 
 |---------------------------------------------------------------------------|
 | ID: 3                                                                      |  
 | Brief Description:|   
-|  The platform provides functional settings panel for admin(Faisal) to remove any books unwanted|
+|  The platform provides functional settings panel for admin to remove any unwanted items|
 |                |
 | Primary Actor: |  
 |                |                         
-|  Faisal        |                      
+|  admin        |                      
 |                |                         
 | Secondary Actors: |
 | None.             |  
 | Preconditions:    |
 | 1. Admin will have an account| 
 |  2. Admin will have to login to system|
-| 3. Admin can remove Books  |
+| 3. Admin can remove items  |
 |                            |
 | main flow:        |
 |  1.               |
@@ -111,18 +111,18 @@ Use Case Specification:-
 |  2.2.             |                                     
 |  1. Admin navigates to the "Platform Details" section.| 
 |  2. System retrieves and displays platform details.  |
-|  3. Admin will remove unwanted books.                             |                                                                             
+|  3. Admin will remove unwanted items.                             |                                                                             
 | Postconditions:   |                                                             
 | None                                                           |                                                                                   
 | Alternative Flows:                                             |                                                      
 | None.                                                          |
 
 
-| use case: view books                                                                     | 
+| use case: view items                                                                     | 
 |---------------------------------------------------------------------------|
 | ID: 4                                                                      |  
 | Brief Description:|   
-|  The platform section where customer can be able to view his interested books|
+|  The platform section where customer can be able to view his interested items|
 |                |
 | Primary Actor: |  
 |                |                         
@@ -131,9 +131,9 @@ Use Case Specification:-
 | Secondary Actors: |
 | None.             |  
 | Preconditions:    |
-| 1. customer can view books       |
-| 2. customer can  choose Book          |
-| 3. customer can read books        |
+| 1. customer can view items       |
+| 2. customer can  choose item          |
+| 3. customer can read items        |
 |                                    |
 | main flow:        |
 |  1.               |
@@ -145,11 +145,11 @@ Use Case Specification:-
 | Alternative Flows:                                             |                                                      
 | None.                                                          |
 
-| use case: search books                                                                    | 
+| use case: search items                                                                    | 
 |---------------------------------------------------------------------------|
 | ID: 5                                                                      |  
 | Brief Description:|   
-|  The platform section where customer can search by multiple ways using filters for books|
+|  The platform section where customer can search by multiple ways using filters for items|
 |                |
 | Primary Actor: |  
 |                |                         
@@ -160,7 +160,7 @@ Use Case Specification:-
 | Preconditions:    |
 | 1. customer can see the platform filter search    |
 | 2. customer can  search using easy fetures          |
-| 3. customer can find book and choose more than one filtered output                        |
+| 3. customer can find item and choose more than one filtered output                        |
 |                                    |
 | main flow:        |
 |  1.               |
@@ -172,11 +172,11 @@ Use Case Specification:-
 | Alternative Flows:                                             |                                                      
 | None.                                                          |
 
-| use case: pay books                                                                      | 
+| use case: buy items                                                                      | 
 |---------------------------------------------------------------------------|
 | ID: 6                                                                      |  
 | Brief Description:|   
-|  the section when customer can choose his interested books and pay for the book|
+|  the section when customer can choose his interested items and pay for the item|
 |                |
 | Primary Actor: |  
 |                |                         
@@ -186,7 +186,7 @@ Use Case Specification:-
 | None.             |  
 | Preconditions:    |
 | 1. customer can add his payment info |
-| 2. customer will choose the book and start pay          |
+| 2. customer will choose the item and start pay          |
 | 3. customer can save his payment transaction for next time |
 |                                    |
 | main flow:        |
@@ -199,10 +199,9 @@ Use Case Specification:-
 | Alternative Flows:                                             |                                                      
 | None.                                                          |
 
-                                              
-                                                 
 
 
+                  
 # Functional-Requirements
 
 1. The website shall provide apparel items curated by the Brand Representative.
