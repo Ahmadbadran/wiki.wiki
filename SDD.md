@@ -59,8 +59,25 @@ The system architecture of our Online Outlet Store, "Online Outlet Store," is de
 ![splash.png](https://github.com/Ahmadbadran/wiki/blob/main/Splash%20Screen.png)
 
 - Home screen
-![home.png](https://github.com/Ahmadbadran/wiki/blob/main/Home%20Screen.png)
+![home.png](https://github.com/Ahmadbadran/wiki/blob/main/Home%20Page.png)
 
+- product screen
+![product.png](https://github.com/Ahmadbadran/wiki/blob/main/Product%20Page.png)
+
+- cart screen
+![cart.png](https://github.com/Ahmadbadran/wiki/blob/main/Cart.png)
+
+- delivery/checkout screen
+![checkout.png](https://github.com/Ahmadbadran/wiki/blob/main/delivery.png)
+
+- payment screen
+![payment.png](https://github.com/Ahmadbadran/wiki/blob/main/Payment.png)
+
+- confirm screen
+![confirm.png](https://github.com/Ahmadbadran/wiki/blob/main/confirm.png)
+
+- successful screen
+![successful.png](https://github.com/Ahmadbadran/wiki/blob/main/successful.png)
 
 ## Navigation:
 - Update navigation wireframes to include filters for categories like types, brands, sizes, and colors.
