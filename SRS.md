@@ -26,20 +26,182 @@ In the realm of fashion, having an engaging online platform that will provide cl
 # Use-Case
 ![Use Case Diagram Updated URL](https://github.com/ASU-Faisal/SRS_Project/blob/main/jj.png)
 
-| Use Case: ADD Clothing Item                                                            | 
-|---------------------------------------------------------------------------------------|
-| ID: 1                                                                                 |
-| Brief Description: Admin panel settings allow the brand representative to add new items|
-| Primary Actor: Brand Representative                                                   |
-| Preconditions: Admin navigates to the "Platform Details" section                       |
-| Main Flow:                                                                             |
-|  1. Admin navigates to the "Platform Details" section.                                 |
-|  2. System retrieves and displays platform details.                                    |
-|  3. Admin adds clothing items.                                                         |
-| Postconditions: New clothing items are added and listed on the platform.               |
-| Alternative Flows: None.                                                               |
+Use Case Specification:-                                                          
+| use case: ADD Book                                                                     | 
+|---------------------------------------------------------------------------|
+| ID: 1                                                                     | 
+| Brief Description:|   
+| The platform will display the settings for the admin (Faisal) panel to add new books|
+|                   |
+| Primary Actor:    |  
+|                   |                         
+|  Faisal           |                      
+|                   |                         
+| Secondary Actors: |
+| None.             |  
+| Preconditions:    |
+| main flow:        |
+|  1.               |
+|  2.               |
+|  2.1.             |
+|  2.2.             |                                     
+|  1. Admin navigates to the "Platform Details" section.| 
+|  2. System retrieves and displays platform details.   |
+|  3. Admin will add books.                             |                                                                             
+| Postconditions:                                       |                                                             
+|  1. The Admin has displayed the platform details.     |            
+|  2. The Admin has displayed section for adding books. | 
+|  3. The Admin has add Books.                          |                                                                                    
+| Alternative Flows:                                    |                                                      
+| None.                                                 |
 
-... (similar updates for each use case to reflect clothing items instead of books)
+| use case: update books                                                    | 
+|---------------------------------------------------------------------------|
+| ID: 2                                                                     |   
+| Brief Description:|   
+| The platform provides functional management for admin (Faisal) to update books|
+|                                                                               |
+| Primary Actor:                                                                |  
+|                                                                               |                         
+|  Faisal                                                                       |                      
+|                |                         
+| Secondary Actors: |
+| None.             |  
+| Preconditions:    |
+| 1. Admin will have an account| 
+|  2. Admin will have to login to system|
+| 3. Admin can update Books  |
+|                            |
+| main flow:        |
+|  1.               |
+|  2.               |
+|  2.1.             |
+|  2.2.             |                                     
+|  1. Admin navigates to the "Platform Details" section.| 
+|  2. System retrieves and displays platform details.  |
+|  3. Admin will update books.                             |                                                                             
+| Postconditions:   |                                                             
+|  1. The platform has displayed the platform details. |            
+|  2. The Platform has displayed history updated book.| 
+|  3. The platform has update old Book.              |                                                                                    
+| Alternative Flows:                                             |                                                      
+| None.                                                          |
+
+| use case: remove book                                                                     | 
+|---------------------------------------------------------------------------|
+| ID: 3                                                                      |  
+| Brief Description:|   
+|  The platform provides functional settings panel for admin(Faisal) to remove any books unwanted|
+|                |
+| Primary Actor: |  
+|                |                         
+|  Faisal        |                      
+|                |                         
+| Secondary Actors: |
+| None.             |  
+| Preconditions:    |
+| 1. Admin will have an account| 
+|  2. Admin will have to login to system|
+| 3. Admin can remove Books  |
+|                            |
+| main flow:        |
+|  1.               |
+|  2.               |
+|  2.1.             |
+|  2.2.             |                                     
+|  1. Admin navigates to the "Platform Details" section.| 
+|  2. System retrieves and displays platform details.  |
+|  3. Admin will remove unwanted books.                             |                                                                             
+| Postconditions:   |                                                             
+| None                                                           |                                                                                   
+| Alternative Flows:                                             |                                                      
+| None.                                                          |
+
+
+| use case: view books                                                                     | 
+|---------------------------------------------------------------------------|
+| ID: 4                                                                      |  
+| Brief Description:|   
+|  The platform section where customer can be able to view his interested books|
+|                |
+| Primary Actor: |  
+|                |                         
+|  Customer      |                      
+|                |                         
+| Secondary Actors: |
+| None.             |  
+| Preconditions:    |
+| 1. customer can view books       |
+| 2. customer can  choose Book          |
+| 3. customer can read books        |
+|                                    |
+| main flow:        |
+|  1.               |
+|  2.               |
+|  2.1.             |
+|  2.2.             |                                                                                                               
+| Postconditions:   |                                                             
+| None                                                           |                                                                                   
+| Alternative Flows:                                             |                                                      
+| None.                                                          |
+
+| use case: search books                                                                    | 
+|---------------------------------------------------------------------------|
+| ID: 5                                                                      |  
+| Brief Description:|   
+|  The platform section where customer can search by multiple ways using filters for books|
+|                |
+| Primary Actor: |  
+|                |                         
+|  Customer      |                      
+|                |                         
+| Secondary Actors: |
+| None.             |  
+| Preconditions:    |
+| 1. customer can see the platform filter search    |
+| 2. customer can  search using easy fetures          |
+| 3. customer can find book and choose more than one filtered output                        |
+|                                    |
+| main flow:        |
+|  1.               |
+|  2.               |
+|  2.1.             |
+|  2.2.             |                                                                                                               
+| Postconditions:   |                                                             
+| None                                                           |                                                                                   
+| Alternative Flows:                                             |                                                      
+| None.                                                          |
+
+| use case: pay books                                                                      | 
+|---------------------------------------------------------------------------|
+| ID: 6                                                                      |  
+| Brief Description:|   
+|  the section when customer can choose his interested books and pay for the book|
+|                |
+| Primary Actor: |  
+|                |                         
+|  Customer      |                      
+|                |                         
+| Secondary Actors: |
+| None.             |  
+| Preconditions:    |
+| 1. customer can add his payment info |
+| 2. customer will choose the book and start pay          |
+| 3. customer can save his payment transaction for next time |
+|                                    |
+| main flow:        |
+|  1.               |
+|  2.               |
+|  2.1.             |
+|  2.2.             |                                                                                                               
+| Postconditions:   |                                                             
+| None                                                           |                                                                                   
+| Alternative Flows:                                             |                                                      
+| None.                                                          |
+
+                                              
+                                                 
+
 
 # Functional-Requirements
 
